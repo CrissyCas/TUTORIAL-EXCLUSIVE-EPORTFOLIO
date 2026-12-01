@@ -350,7 +350,7 @@ MODAL
     margin-bottom: 5px;
 }
 
-.modal__subtitle {
+.modal__sub-title {
     margin: 12px 0 24px 0;
     font-size: 14px;
 }
@@ -385,7 +385,7 @@ MODAL
     color: #f06449;
 }
 
-modal__overlay {
+.modal__overlay {
     position: absolute;
     top: 0;
     left: 0;
@@ -394,6 +394,7 @@ modal__overlay {
     display: flex;
     justify-content: center;
     align-items: center;
+    display: none;
 }
 
 .modal__overlay--loading {
