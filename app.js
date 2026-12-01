@@ -11,11 +11,11 @@
        event.target,
        'BHvnPHQOSb5vc2cGb'
     )
-    .then((response) => {
-        loading.classList += " modal__overlay--visible"
-        success.classList += " modal__overlay--visible"
-    }).catch((error) => {
-       loading.classList.remove(" modal__overlay--visible");
+    .then(() => {
+        loading.classList.add("modal__overlay--visible");
+        success.classList.add("modal__overlay--visible");
+    }).catch(() => {
+       loading.classList.remove("modal__overlay--visible");
        alert(
         "The email service is temporarily unavailable. Please contact me directly at crissycas@gmail.com"
        )
